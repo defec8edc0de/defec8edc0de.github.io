@@ -25,16 +25,3 @@
   summary:
     en: "First run of the workshop at TROOPERS: auditing and attacking Kubernetes on a shared K3s cluster, from fundamentals to cluster compromise, ending in an attack-and-defence game."
     de: "Erste Ausgabe des Workshops bei TROOPERS: Kubernetes auf einem gemeinsamen K3s-Cluster auditieren und angreifen, von den Grundlagen bis zur Cluster-Kompromittierung, mit einem abschließenden Attack-&-Defense-Spiel."
-- id: hmts-2027-05
-  title: Offensive Kubernetes Security 101
-  provider: HM Training Solutions
-  url: https://hm-ts.de/trainer/tutor/sebastian-funke
-  year: 2027
-  start: 2027-05-11
-  end: 2027-05-12
-  format: { en: "Public online training (course M08-27-05)", de: "Offene Online-Schulung (Kurs M08-27-05)" }
-  role: { en: "Trainer", de: "Trainer" }
-  badge: null
-  summary:
-    en: "The public version of the offensive Kubernetes training, bookable through HM Training Solutions."
-    de: "Die offene Variante des offensiven Kubernetes-Trainings, buchbar über HM Training Solutions."

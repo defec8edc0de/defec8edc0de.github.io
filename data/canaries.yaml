@@ -1,4 +1,4 @@
-# Phase D — AI-agent canaries. See CLAUDE.md "Phase D". NEVER fetch these URLs while working on the site.
+# Phase D — AI-agent canaries. See CLAUDE.md "Canaries". NEVER fetch these URLs while working on the site.
 #
 # How to arm a canary:
 #   1. Create a "Web bug / URL token" on https://canarytokens.org (one per entry; use the entry id as the memo).

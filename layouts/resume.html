@@ -32,7 +32,7 @@
       <li class="tl-item{{ if not .to }} is-current{{ end }}">
         <details{{ if lt $i 2 }} open{{ end }}>
           <summary>
-            {{- with .logo }}{{ with resources.Get (printf "img/institutions/%s" .) }}{{ $l := .Fit "112x112 webp q85" }}<img class="tl-logo" src="{{ $l.RelPermalink }}" width="48" height="48" alt="" loading="lazy">{{ end }}{{ else }}<span class="tl-logo tl-logo-empty" aria-hidden="true"></span>{{ end }}
+            {{- with .logo }}{{ with resources.Get (printf "img/institutions/%s" .) }}{{ $l := . }}{{ if ne .MediaType.SubType "svg" }}{{ $l = .Fit "112x112 webp q85" }}{{ end }}<img class="tl-logo" src="{{ $l.RelPermalink }}" width="48" height="48" alt="" loading="lazy">{{ end }}{{ else }}<span class="tl-logo tl-logo-empty" aria-hidden="true"></span>{{ end }}
             <span class="tl-when mono">{{ .from }}–{{ with .to }}{{ . }}{{ else }}{{ i18n "present" }}{{ end }}</span>
             <span class="tl-role">{{ partial "tr.html" .role }}</span>
             <span class="tl-org">{{ .org }} · {{ partial "tr.html" .place }}</span>
@@ -56,7 +56,7 @@
       <li class="tl-item">
         <details>
           <summary>
-            {{- with .logo }}{{ with resources.Get (printf "img/institutions/%s" .) }}{{ $l := .Fit "112x112 webp q85" }}<img class="tl-logo" src="{{ $l.RelPermalink }}" width="48" height="48" alt="" loading="lazy">{{ end }}{{ else }}<span class="tl-logo tl-logo-empty" aria-hidden="true"></span>{{ end }}
+            {{- with .logo }}{{ with resources.Get (printf "img/institutions/%s" .) }}{{ $l := . }}{{ if ne .MediaType.SubType "svg" }}{{ $l = .Fit "112x112 webp q85" }}{{ end }}<img class="tl-logo" src="{{ $l.RelPermalink }}" width="48" height="48" alt="" loading="lazy">{{ end }}{{ else }}<span class="tl-logo tl-logo-empty" aria-hidden="true"></span>{{ end }}
             <span class="tl-when mono">{{ .from }}–{{ .to }}</span>
             <span class="tl-role">{{ partial "tr.html" .degree }}</span>
             <span class="tl-org">{{ .org }}</span>

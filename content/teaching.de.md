@@ -1,7 +1,7 @@
 ---
 title: "Trainings"
-description: "Praxisnahe offensive Kubernetes-Sicherheitstrainings bei TROOPERS und mit HM Training Solutions."
+description: "Offensive K8s Security 101, ein praxisnaher Kubernetes-Security-Workshop bei TROOPERS25 und TROOPERS26."
 layout: teaching
 ---
 
-Die meisten Kubernetes-Schulungen zeigen, wie man einen Cluster betreibt. In **Offensive K8s Security 101** lernt ihr, wie Cluster umfallen. Zuerst prüft ihr einen gemeinsamen Cluster so, wie es ein Auditor tun würde, dann greift ihr ihn an, und am Ende verteidigt jeder seinen eigenen Namespace gegen alle anderen. Ich gebe das Training zusammen mit meinem ERNW-Kollegen Sven Nobis.
+Die meisten Kubernetes-Schulungen zeigen, wie man einen Cluster betreibt. In **Offensive K8s Security 101** haben die Teilnehmenden gelernt, wie Cluster umfallen. Zuerst haben sie einen gemeinsamen Cluster so geprüft, wie es ein Auditor tun würde, dann haben sie ihn angegriffen, und am Ende hat jeder seinen eigenen Namespace gegen alle anderen verteidigt. Den Workshop habe ich zusammen mit Sven Nobis bei TROOPERS25 und TROOPERS26 gegeben.

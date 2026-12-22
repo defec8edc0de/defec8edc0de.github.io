@@ -2,7 +2,7 @@
 
 > {{ site.Params.description }}
 
-Personal site of {{ site.Params.author }} (handle: {{ site.Params.handle }}), senior security analyst in ERNW's cloud security team, Heidelberg, Germany. Focus: cloud and Kubernetes security, container platform reviews, scenario-based red teaming, offensive Kubernetes trainings.
+Personal site of {{ site.Params.author }} (handle: {{ site.Params.handle }}), red team penetration tester, Heidelberg, Germany. Focus: red teaming, cloud and Kubernetes security, container platform reviews, scenario-based red teaming, offensive Kubernetes trainings.
 
 ## Pages
 

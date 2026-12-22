@@ -111,14 +111,14 @@ ignoreFiles = ['\.bin$']
     direction = "ltr"
     weight = 1
     [languages.en.params]
-      description = "Senior security analyst at ERNW focused on cloud and Kubernetes security: cloud account and container platform reviews, scenario-based red teaming, offensive Kubernetes trainings."
+      description = "Red team penetration tester focused on cloud and Kubernetes security: red teaming, specialised pentests of cloud-native platforms, cloud account and container platform reviews, offensive Kubernetes trainings."
   [languages.de]
     locale = "de"
     label = "Deutsch"
     direction = "ltr"
     weight = 2
     [languages.de.params]
-      description = "Senior Security Analyst bei ERNW mit Schwerpunkt Cloud- und Kubernetes-Sicherheit: Cloud-Account- und Container-Plattform-Reviews, szenariobasiertes Red Teaming, offensive Kubernetes-Trainings."
+      description = "Red Team Penetration Tester mit Schwerpunkt Cloud- und Kubernetes-Sicherheit: Red Teaming, spezialisierte Pentests Cloud-nativer Plattformen, Cloud-Account- und Container-Plattform-Reviews, offensive Kubernetes-Trainings."
 
 [sitemap]
   changeFreq = "monthly"

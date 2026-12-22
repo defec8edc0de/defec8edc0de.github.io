@@ -1,4 +1,4 @@
-# Cloud & container platforms covered by reviews. Spellings normalised — confirm "Kubermatic KKP" / "SAP Kubernikus".
+# Cloud & container platforms covered by reviews.
 groups:
   - id: public
     label: { en: Public cloud, de: Public Cloud }
@@ -28,11 +28,11 @@ reviews:
   - id: red-team
     title: { en: Scenario-based red teaming, de: Szenariobasiertes Red Teaming }
     text:
-      en: "I've led red-team assessments against cloud and container platforms with realistic attacker goals and a tight scope. The aim is always results the team can actually fix."
-      de: "Ich habe Red-Team-Assessments gegen Cloud- und Container-Plattformen geleitet, mit realistischen Angreiferzielen und klarem Rahmen. Ziel sind immer Ergebnisse, die das Team auch wirklich beheben kann."
+      en: "Red-team assessments against cloud and container platforms, with realistic attacker goals and a tight scope. The aim is always results the team can actually fix."
+      de: "Red-Team-Assessments gegen Cloud- und Container-Plattformen, mit realistischen Angreiferzielen und klarem Rahmen. Ziel sind immer Ergebnisse, die das Team auch wirklich beheben kann."
   - id: teaching
     title: { en: Teaching, de: Lehre }
     text:
-      en: "Together with Sven Nobis I teach Offensive Kubernetes Security 101 at TROOPERS and as an open training with HM Training Solutions."
-      de: "Mit Sven Nobis gebe ich Offensive Kubernetes Security 101 bei TROOPERS und als offene Schulung bei HM Training Solutions."
+      en: "Together with Sven Nobis I taught the two-day workshop Offensive K8s Security 101 at TROOPERS25 and TROOPERS26."
+      de: "Mit Sven Nobis habe ich den zweitägigen Workshop Offensive K8s Security 101 bei TROOPERS25 und TROOPERS26 gegeben."
     link: /teaching/

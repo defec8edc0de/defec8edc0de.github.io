@@ -1,7 +1,7 @@
 ---
 title: "Teaching"
-description: "Hands-on offensive Kubernetes security trainings at TROOPERS and with HM Training Solutions."
+description: "Offensive K8s Security 101, a hands-on Kubernetes security workshop at TROOPERS25 and TROOPERS26."
 layout: teaching
 ---
 
-Most Kubernetes trainings show you how to run a cluster. In **Offensive K8s Security 101** you learn how clusters fall over. You start by auditing a shared cluster the way an assessor would, then you attack it, and at the end everyone defends their own namespace against everyone else. I give it together with my ERNW colleague Sven Nobis.
+Most Kubernetes trainings show you how to run a cluster. In **Offensive K8s Security 101** participants learned how clusters fall over. They started by auditing a shared cluster the way an assessor would, then attacked it, and at the end everyone defended their own namespace against everyone else. I gave the workshop together with Sven Nobis at TROOPERS25 and TROOPERS26.
